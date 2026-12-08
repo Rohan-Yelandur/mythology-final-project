@@ -29,15 +29,21 @@ function Writeup() {
       <p>I host the website on Vercel, which runs the serverless function needed to track players' choices.</p>
 
       <h2>Commentary</h2>
-      I chose this project because as I was reading the Odyssey, I felt that Odysseus' crew dying felt unfair.
-      Inspired by https://neal.fun/absurd-trolley-problems
-      
       <p>
-        Who I asked for data...
-        What the results showed...
+        I chose this project because as I was reading the <em>Odyssey</em>, I felt that Odysseus' crew dying
+        felt unfair.
+      </p>
+      <p>
+        Inspired by <a href="https://neal.fun/absurd-trolley-problems">https://neal.fun/absurd-trolley-problems</a>
+      </p>
+      <p>Who I asked for data...</p>
+      <p>What the results showed...</p>
+      <p>Was going to include lotus eater scenario but project step 5 and collaboration
+        with classmates helped me find better scenarios.
+      </p>
+      <p>
         I purposely left the overarching thesis until the end so user could make fairly unbiased choices.
       </p>
-      
 
       <h2>Citations</h2>
       <ul>
@@ -45,15 +51,13 @@ function Writeup() {
           Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton &amp; Company, 2018.
         </li>
         <li>
-          Armitage, Edward. <em>The Return of Ulysses</em>. 1840, Leeds Art Gallery, Leeds.{' '}
-          <em>[Website]</em>.
+          Armitage, Edward. <em>The Return of Ulysses</em>. 1840, Leeds Art Gallery, Leeds.
         </li>
         <li>
-          Böcklin, Arnold. <em>Odysseus and Calypso</em>. 1882, Kunstmuseum Basel, Basel. <em>[Website]</em>.
+          Böcklin, Arnold. <em>Odysseus and Calypso</em>. 1882, Kunstmuseum Basel, Basel.
         </li>
         <li>
-          Böcklin, Arnold. <em>Odysseus and Polyphemus</em>. 1896, Museum of Fine Arts, Boston.{' '}
-          <em>[Website]</em>.
+          Böcklin, Arnold. <em>Odysseus and Polyphemus</em>. 1896, Museum of Fine Arts, Boston.
         </li>
         <li>
           D'Antonio, Gino. <em>[Title]</em>. 1968 <em>Look and Learn</em>. Licensed
@@ -70,12 +74,10 @@ function Writeup() {
           Sanctuary of Echoes. <em>[Title]</em>. 2026. <em>Sanctuary of Echoes</em>.
         </li>
         <li>
-          Turner, J. M. W. <em>Ulysses Deriding Polyphemus</em>. 1829, National Gallery, London.{' '}
-          <em>[Website]</em>.
+          Turner, J. M. W. <em>Ulysses Deriding Polyphemus</em>. 1829, National Gallery, London.
         </li>
         <li>
-          Van Thulden, Theodoor. <em>Odysseus Fighting the Cicones</em>. 1632, [Museum, City].{' '}
-          <em>[Website]</em>.
+          Van Thulden, Theodoor. <em>Odysseus Fighting the Cicones</em>. 1632, [Museum, City].
         </li>
       </ul>
     </main>

@@ -10,7 +10,7 @@ function Footer() {
         </a>
         <div className="footer-bottom">
           <p className="footer-credit">
-            Built by Rohan Yelandur for Introduction to Classical Mythology @ UT Austin, Fall 2026
+            Built by Rohan Yelandur (EID: rry256) for Introduction to Classical Mythology @ UT Austin, Fall 2026
           </p>
           <div className="footer-icons">
             <a
