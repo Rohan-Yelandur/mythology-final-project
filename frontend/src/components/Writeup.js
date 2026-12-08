@@ -7,8 +7,7 @@ function Writeup() {
       <h1>Project Writeup</h1>
 
       <p>
-        I built my project using the JavaScript coding language and React user-interface framework.
-        Below are some snapshots of the process...
+        Below are some snapshots of my creative process...
       </p>
 
       <img src="/no_styling.PNG" alt="Unstyled version of the site" />
@@ -24,15 +23,61 @@ function Writeup() {
       <p>I styled using CSS and tested the website using DevTools to make sure it worked on all types of devices, including mobile.</p>
 
       <img src="/upstash.png" alt="Vote counts in the Upstash Redis Data Browser" />
-      <p>I track a count of how many of each choice were per scenario. These selections are stored in a database called Upstash Redis.</p>
+      <p>I track how many user picked each choice for every scenario. These selections are stored in a database called Upstash Redis.</p>
 
       <img src="/vercel_deployment.png" alt="The production deployment on Vercel" />
       <p>I host the website on Vercel, which runs the serverless function needed to track players' choices.</p>
 
-      <h2>Citations</h2>
+      <h2>Commentary</h2>
+      I chose this project because as I was reading the Odyssey, I felt that Odysseus' crew dying felt unfair.
+      Inspired by https://neal.fun/absurd-trolley-problems
+      
       <p>
-        Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton &amp; Company, 2018.
+        Who I asked for data...
+        What the results showed...
+        I purposely left the overarching thesis until the end so user could make fairly unbiased choices.
       </p>
+      
+
+      <h2>Citations</h2>
+      <ul>
+        <li>
+          Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton &amp; Company, 2018.
+        </li>
+        <li>
+          Armitage, Edward. <em>The Return of Ulysses</em>. 1840, Leeds Art Gallery, Leeds.{' '}
+          <em>[Website]</em>.
+        </li>
+        <li>
+          Böcklin, Arnold. <em>Odysseus and Calypso</em>. 1882, Kunstmuseum Basel, Basel. <em>[Website]</em>.
+        </li>
+        <li>
+          Böcklin, Arnold. <em>Odysseus and Polyphemus</em>. 1896, Museum of Fine Arts, Boston.{' '}
+          <em>[Website]</em>.
+        </li>
+        <li>
+          D'Antonio, Gino. <em>[Title]</em>. 1968 <em>Look and Learn</em>. Licensed
+          under [Creative Commons license name].
+        </li>
+        <li>
+          <em>Head of Odysseus</em>. Sperlonga group, Museo Archeologico Nazionale, Sperlonga. Photograph by
+          Jastrow, 2006. <em>Wikimedia Commons</em>.
+        </li>
+        <li>
+          "Odysseus's Encounter with the Laestrygones." <em>Encyclopædia Britannica</em>. Accessed 29 Nov. 2026.
+        </li>
+        <li>
+          Sanctuary of Echoes. <em>[Title]</em>. 2026. <em>Sanctuary of Echoes</em>.
+        </li>
+        <li>
+          Turner, J. M. W. <em>Ulysses Deriding Polyphemus</em>. 1829, National Gallery, London.{' '}
+          <em>[Website]</em>.
+        </li>
+        <li>
+          Van Thulden, Theodoor. <em>Odysseus Fighting the Cicones</em>. 1632, [Museum, City].{' '}
+          <em>[Website]</em>.
+        </li>
+      </ul>
     </main>
   );
 }

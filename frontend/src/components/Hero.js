@@ -9,7 +9,7 @@ function Hero() {
         <p className="hero-subheading">Odyssey Edition</p>
       </div>
       <p className="hero-credit">
-        J.M.W. Turner, 1829
+        "Ulysses Deriding Polyphemus", J.M.W. Turner, 1829
       </p>
     </section>
   );

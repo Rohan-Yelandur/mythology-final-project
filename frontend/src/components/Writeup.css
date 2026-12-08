@@ -24,3 +24,13 @@
   margin-left: auto;
   margin-right: auto;
 }
+
+.writeup ul {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.writeup li {
+  margin-bottom: 0.75rem;
+}

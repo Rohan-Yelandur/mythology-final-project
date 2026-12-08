@@ -4,31 +4,15 @@
     "title": "The Cicones",
     "citation": "Book 9, lines 40-66",
     "image": "/cicones.jpg",
-    "imageCredit": "Theodoor van Thulden, 1632",
-    "setup": "Your first stop after Troy is Ismarus, the city of the Cicones peoples. Your crew sacked the city and divied up the treasure, and you are told to leave right away. Yet, when you look around, there's still wine to drink and sheep and cattle to eat.",
+    "imageCredit": "\"Odysseus Fighting the Cicones\", Theodoor van Thulden, 1632",
+    "setup": "Your first stop after Troy is Ismarus, the city of the Cicones people. Your crew sacked the city and divied up the treasure, and you are told to leave right away. Yet, when you look around, there's still wine to drink and sheep and cattle to eat.",
     "choices": [
       { "id": "leave", "text": "Leave right away" },
       { "id": "stay", "text": "Stay and feast" }
     ],
     "poemChoice": "stay",
     "analysis": [
-      "Analysis..."
-    ]
-  },
-  {
-    "id": "lotus-eaters",
-    "title": "The Lotus-Eaters",
-    "citation": "Book 9, lines 84-105",
-    "image": "/lotus_eaters.jpg",
-    "imageCredit": "Painting of the Lotus-Eaters signed NB",
-    "setup": "After 9 days blown off course by storms, your ship reaches the land of the Lotus-Eaters. The people are friendly, and they offer you the lotus flower to eat. Eating it makes you feel a sweet, peaceful Euphoria. Yet, with each bite you feel your image of home slipping.",
-    "choices": [
-      { "id": "refuse", "text": "Stop eating the lotus and keep sailing" },
-      { "id": "eat", "text": "Eat the lotus and feel happiness forever" }
-    ],
-    "poemChoice": "eat",
-    "analysis": [
-      "Analysis..."
+      "In the Odyssey, Odysseus leads the attack on Ismarus. His narration divvies up credit and fault through his choice of pronouns. In respect to the successes of the raid, he gives himself credit saying \"**I** sacked the town and killed the men\" (Od. 9.41-42). When the Greeks' actions start to lead to their demise, Odysseus separates himself from his troops. He says \"**Those** fools refused to listen. **They** were drinking wine excessively, and killing sheep and cattle along the beach\" (Od. 9.45-47). Later the Cicones called on their allies who fought back and killed six men from every Greek ship (Od. 9.59-60). The disaster that happened on Odysseus' watch now becomes Zeus' fault; Odysseus says \"Then Zeus gave **us** bad luck\" (Od. 9.51-52). This is the same blaming of the gods that Zeus complains about earlier on (Od. 1.32-35). Only when he is Zeus's victim does Odysseus say 'us' again. In his own retelling, Odysseus tells us that he ordered a retreat when he advised his troops: \"... we must run away\" (Od. 9.44). However, he is the only one that can affirm this, and there is no true guarantee his story is reliable. The raid was his decision, and yet 72 (6 men from each of 12 ships) of his men pay the price (Od. 9.158). In this case, the crew ignored their captain, but soon we may see what happens when the captain ignores his crew..."
     ]
   },
   {
@@ -36,7 +20,7 @@
     "title": "Polyphemus",
     "citation": "Book 9, lines 106-566",
     "image": "/polyphemus.jpg",
-    "imageCredit": "Arnold Böcklin, 1896",
+    "imageCredit": "\"Odysseus and Polyphemus\", Arnold Böcklin, 1896",
     "setup": "You landed on the Island of the Cyclops, and got trapped in his cave. You escaped by blinding the Cyclops Polyphemus and hiding your men under his sheep. He still thinks your name is Nobody. Now your ship is pulling away from the shore, and he is raging at you on the cliffs.",
     "choices": [
       { "id": "silent", "text": "Row away in silence" },
@@ -44,7 +28,23 @@
     ],
     "poemChoice": "shout",
     "analysis": [
-      "Analysis..."
+      "In the story, Odysseus and his men find the Cyclops' cave empty, and the crew begs him to take what they can and leave. The roles are reversed here, since now the crew warn their captain and he is the one who refuses to listen (Od. 9.223-228). Whereas previously Odysseus placed blame on his troops, this time no one is called a fool. Polyphemus traps the Greeks and eats six of his men before Odysseus blinds him and escapes (Od. 9.233-471). As their ships are leaving the island, Odysseus recounts that \"my crew begged me to stop, and pleaded with me\" (Od. 9.492-493). He flat out ignores them and shouts \"say that Odysseus, the city-sacker... destroyed your sight.\" (Od. 9.502-506). Polyphemus then prays to Poseidon for revenge, but knows that Odysseus' homecoming is guaranteed: \"Or if it is fated that he will see his family, then let him get there late and with no honor, in pain and lacking ships, and having caused the death of all his men\" (Od. 9.531-535). The curse can only cost Odysseus time and honor, but it costs his soldiers their lives. The crew made the choices that would have best served to help them return home, and Odysseus overrules them. Yet it is these sane men who are eaten alive, while Odysseus serves his own ego and chases kleos."
+    ]
+  },
+  {
+    "id": "laestrygonians",
+    "title": "The Laestrygonians",
+    "citation": "Book 10, lines 135",
+    "image": "/laestrygones.png",
+    "imageCredit": "\"Odysseus's Encounter with the Laestrygones\", Artist Unknown, ~50 BCE",
+    "setup": "You are the captain of one of the ships in Odysseus's fleet. After six days at sea, the fleet reaches the land of the Laestrygonians. The harbor is surrounded by steep cliffs with a narrow entrance, and the water inside is perfectly calm. The other captains are steering their ships inside.",
+    "choices": [
+      { "id": "inside", "text": "Land inside the calm, sheltered harbor with the fleet" },
+      { "id": "outside", "text": "Tie up outside at the entrance" }
+    ],
+    "poemChoice": "inside",
+    "analysis": [
+      "In the real story's events, Odysseus and his crew choose different spots to anchor their ships. By his own description the harbor was the safest spot to land: \"No waves rear up in there, not even small ones. White calm is everywhere\" (Od. 10.91-92). Odysseus \"was the only one who chose to moor [his] ship outside the harbor, fastening the cables to a rock a way away\" (Od. 10.94-96). He never explains why he made this seemingly unnecessary choice, and never warns anyone else. Soon, the Greeks are attacked by the Laestrygonians, giants who throw boulders and spear men like fish (Od. 10.121-124). While 11 of the 12 Greek ships are destroyed, the single largest loss of life in the story, Odysseus is off by himself getting to safety (Od. 10.128-133).  Zeus says that the mortals bring on their own folly, but here the troops did not break an oath, ignore a warning, or even disobey Odysseus (Od. 1.34-35). By Odysseus' own description, the harbor looked like the safest spot, so the other captains made the best choice to get them all home. Odysseus and a few stragglers sail off with their lives for a seemingly worse decision, while the majority of the crew pay the price with their lives."
     ]
   },
   {
@@ -53,14 +53,14 @@
     "citation": "Book 12, lines 201-259",
     "image": "/scylla.png",
     "imageCredit": "Gino D'Antonio, 1968",
-    "setup": "Your ship must pass through a narrow strait between the sea monster Scylla and the whirlpool Charybdis. Scylla could grab your men and eat them, while the whirlpool could swallow the whole ship. The goddess Circe told you to steer close to Scylla and accept the guaranteed loss of 6 men. However, you could face Charybdis and try to fight it off, potentially saving them all.",
+    "setup": "Your ship must pass through a narrow strait between the sea monster Scylla and the whirlpool Charybdis. Scylla will snatch and eat six of your men, while the whirlpool could swallow the whole ship. Neither can be fought. The goddess Circe told you to steer close to Scylla and accept the loss of six men. However, if you risk Charybdis and time it right, you might get everyone through alive.",
     "choices": [
-      { "id": "silent", "text": "Steer toward the monster" },
-      { "id": "warn", "text": "Head toward the whirlpool" }
+      { "id": "scylla", "text": "Steer toward the monster" },
+      { "id": "charybdis", "text": "Head toward the whirlpool" }
     ],
-    "poemChoice": "silent",
+    "poemChoice": "scylla",
     "analysis": [
-      "[Analysis: ...]"
+      "In the Odyssey, the goddess Circe tells Odysseus to steer close to Scylla, accept the loss of six men, and not fight (Od. 12.115-126). This warning is never heard by the crew as Odysseus purposely doesn't tell them (Od. 12.224-227).  Circe's warning gets followed only partially. They follow her route and sail near Scylla, but Odysseus \"dressed [himself] in glorious armor; in my hands I took two long spears\" (Od. 12.228-230). This disobedience from the gods costs Odysseus nothing but sadness. The one man who ignored the warning is untouched, and instead \"Scylla snatched six men from the ship\" (Od. 12.245). Once again, those six who perished disobeyed no orders and their obedience to Odysseus is what kept the ship moving towards their home in Ithaca."
     ]
   },
   {
@@ -68,7 +68,7 @@
     "title": "The Cattle of Helios",
     "citation": "Book 12 lines 260-418",
     "image": "/cattle_of_helios.jpg",
-    "imageCredit": "Sanctuary of Echoes, 2026",
+    "imageCredit": "\"Odysseus and the cattle of Helios\", Sanctuary of Echoes, 2026",
     "setup": "Your ship is stranded on Thrinacia, the island where the sun god Helios keeps his cattle. The winds have you trapped here for a month and the food is dwindling. Circe and Tiresias have both warned you that eating the cattle will curse you and your crew.",
     "choices": [
       { "id": "starve", "text": "Respect the gods and potentially starve" },
@@ -76,8 +76,7 @@
     ],
     "poemChoice": "eat",
     "analysis": [
-      "put analysis here",
-      "more analysis"
+      "This time Odysseus passes the warning along to the rest of his crew, and the crew swear an oath not to touch the herds (Od. 12.300-305).  The winds do cause the men to starve slowly. They stave off their hunger in any way they can, first by eating their rations and then by hunting any animals they can find. The crew eventually slaughters and eats the cattle, but only out of necessity. Even then, Eurylochus wants to appease Helios by offering the best cows to the gods and building temples when they return to Ithaca (Od. 12.339-358). Their rule-breaking is still meant to serve nostos, as they reason that having a chance of returning home is better than starving to death on the island, a fate they call \"most miserable of all\" (Od. 12.342). The crew choose the best of two awful scenarios, at a point where they have been forced close to death. The gods' test on the remaining men isn't equal, as Odysseus never has to face this temptation since he's been put to sleep (Od. 12.367). When the wind eventually lets up, all but Odysseus die at sea, killed by Zeus' wrath (Od. 12.400-418). These deaths fulfill Polyphemus' curse from before, which was brought upon the men by Odysseus' own pride. The crew's efforts to honor the gods don't count for anything, while Odysseus, who never had to face the choice, is the only one spared."
     ]
   },
   {
@@ -85,15 +84,15 @@
     "title": "Calypso's Offer",
     "citation": "Book 5, lines 148-280",
     "image": "/calypso.jpg",
-    "imageCredit": "Arnold Böcklin, 1882",
-    "setup": "You have shipwreck and washed up on the island of the goddess Calypso. You've lost count of time but you have been there for 7 years. The gods have ordered her to let you go home, but she tells you that if you stay with her, she will make you immortal and ageless.",
+    "imageCredit": "\"Odysseus and Calypso\", Arnold Böcklin, 1882",
+    "setup": "You have shipwrecked and washed up on the island of the goddess Calypso. You've lost count of time but you have been there for many years. The gods ordered her to let you go home, but she tells you that if you stay with her, she will make you immortal.",
     "choices": [
       { "id": "leave", "text": "Leave for Ithaca" },
       { "id": "stay", "text": "Stay with Calypso" }
     ],
     "poemChoice": "leave",
     "analysis": [
-      "Analysis..."
+      "Odysseus actually spent 7 years on Calypso's island as the only survivor of his entire fleet. Unlike earlier scenarios, this section of the story is relayed by the narrator rather than Odysseus himself. Those previous stories had no guarantee his retelling was reliable, but now the poem itself says that no matter what happened Odysseus' homecoming was always guaranteed.  Zeus states that \"it is granted him to see the ones he loves, beneath his own high roof, in his own country\" (Od. 5.41-43). This shows that the unevenness of fates is not just luck or Odysseus making himself look good, but is built into the fabric of the story itself. Odysseus rejects Calypso's offer to make him immortal,  saying \"I want to go back home, and every day I hope that day will come\" (Od. 5.219-220).  Poseidon, who is still mad at Odysseus for blinding his Cyclops son, admits that it is \"his destiny to flee the rope of pain that binds him now\" (Od. 5.288-289). As Odysseus is nearing the end of his journey and about to reach home, his biggest adversaries can only delay him, never stop him. The same curse that cost every one of his men their lives never kills Odysseus, and there is never a clear reason given as to why this is his fate."
     ]
   },
   {
@@ -101,15 +100,15 @@
     "title": "Return to Ithaca",
     "citation": "Books 17, 355-491 ",
     "image": "/return_to_ithaca.jpg",
-    "imageCredit": "Claude Lorrain, 1646",
+    "imageCredit": "\"The Return of Ulysses\", Edward Armitage, 1840",
     "setup": "You are home at last after 20 years. Athena has disguised you as an old beggar, and the suitors who want to marry your wife are feasting in your hall. When you ask them for food, the suitor Antinous insults you and throws stuff at you.",
     "choices": [
-      { "id": "endure", "text": "Endure it and keep your disguise" },
+      { "id": "endure", "text": "Keep your disguise" },
       { "id": "fight", "text": "Reveal who you are" }
     ],
     "poemChoice": "endure",
     "analysis": [
-      "Analysis..."
+      "After a 20 year long journey home, Odysseus finds his home in disarray. In a stark contrast to the Polyphemus scenario where he could not resist shouting his name, he now keeps quiet.  When the suitor Antinous throws a stool at him, Odysseus stands silently without revealing who he was (Od. 17.462-466). Most of the suitors seen at Odysseus' castle are committing the same sin as the men on Thrinacia: consuming that which is not theirs. However, for the good suitors, they do not decide their own fate and their punishment is unfair. As Athena tells Odysseus to go test the suitors, \"she had no thought of saving any out of the massacre which was to come\" (Od. 17.364-365). The clearest case is Amphinomus, who Odysseus calls decent and intelligent. He is warned directly to leave before the slaughter (Od. 18.124-149). Amphinomus gets troubled by the warning, but does not leave, because \"Athena had condemned him to be defeated by Telemachus with his strong spear\" (Od. 18.155-158). He was warned, he listened, and he still dies, just like the crews who did everything right with the Laestrygonians and Scylla. On the other hand, Odysseus was allowed to live long enough to learn from earlier mistakes, and gets rewarded with homecoming, his family, and revenge. His crew and the decent suitors never got that chance."
     ]
   }
 ]

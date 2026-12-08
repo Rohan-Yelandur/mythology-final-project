@@ -55,7 +55,9 @@ function Scenario({ scenario, chosen, onChoose, showContinue, continueText, onCo
 
           <h3>Analysis</h3>
           {scenario.analysis.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
+            <p key={paragraph}>
+              {paragraph.split('**').map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part))}
+            </p>
           ))}
         </div>
       )}
