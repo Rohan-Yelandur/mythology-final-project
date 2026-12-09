@@ -53,12 +53,12 @@
     "citation": "Book 12, lines 201-259",
     "image": "/scylla.png",
     "imageCredit": "Gino D'Antonio, 1968",
-    "setup": "Your ship must pass through a narrow strait between the sea monster Scylla and the whirlpool Charybdis. Scylla will snatch and eat six of your men, while the whirlpool could swallow the whole ship. Neither can be fought. The goddess Circe told you to steer close to Scylla and accept the loss of six men. However, if you risk Charybdis and time it right, you might get everyone through alive.",
+    "setup": "Your ship is approaching the narrow strait between the sea monster Scylla and the whirlpool Charybdis. The goddess Circe has warned you that Scylla will snatch six of your men as you pass, and that she cannot be fought. Your crew do not know. If you tell them, they might panic, stop rowing, and hide below deck.",
     "choices": [
-      { "id": "scylla", "text": "Steer toward the monster" },
-      { "id": "charybdis", "text": "Head toward the whirlpool" }
+      { "id": "warn", "text": "Warn the crew about Scylla" },
+      { "id": "secret", "text": "Keep it secret so they keep rowing" }
     ],
-    "poemChoice": "scylla",
+    "poemChoice": "secret",
     "analysis": [
       "In the Odyssey, the goddess Circe tells Odysseus to steer close to Scylla, accept the loss of six men, and not fight (Od. 12.115-126). This warning is never heard by the crew as Odysseus purposely doesn't tell them (Od. 12.224-227).  Circe's warning gets followed only partially. They follow her route and sail near Scylla, but Odysseus \"dressed [himself] in glorious armor; in my hands I took two long spears\" (Od. 12.228-230). This disobedience from the gods costs Odysseus nothing but sadness. The one man who ignored the warning is untouched, and instead \"Scylla snatched six men from the ship\" (Od. 12.245). Once again, those six who perished disobeyed no orders and their obedience to Odysseus is what kept the ship moving towards their home in Ithaca."
     ]
@@ -101,12 +101,12 @@
     "citation": "Books 17, 355-491 ",
     "image": "/return_to_ithaca.jpg",
     "imageCredit": "\"The Return of Ulysses\", Edward Armitage, 1840",
-    "setup": "You are home at last after 20 years. Athena has disguised you as an old beggar, and the suitors who want to marry your wife are feasting in your hall. When you ask them for food, the suitor Antinous insults you and throws stuff at you.",
+    "setup": "You are home at last after 20 years. You have strung your old bow, revealed who you are, and shot the suitor Antinous dead. The rest of the suitors are trapped in your hall. Eurymachus begs you for mercy, blames everything on Antinous, and promises that the suitors will repay everything they have eaten and drunk.",
     "choices": [
-      { "id": "endure", "text": "Keep your disguise" },
-      { "id": "fight", "text": "Reveal who you are" }
+      { "id": "mercy", "text": "Show the suitors mercy" },
+      { "id": "kill", "text": "Kill the suitors" }
     ],
-    "poemChoice": "endure",
+    "poemChoice": "kill",
     "analysis": [
       "After a 20 year long journey home, Odysseus finds his home in disarray. In a stark contrast to the Polyphemus scenario where he could not resist shouting his name, he now keeps quiet.  When the suitor Antinous throws a stool at him, Odysseus stands silently without revealing who he was (Od. 17.462-466). Most of the suitors seen at Odysseus' castle are committing the same sin as the men on Thrinacia: consuming that which is not theirs. However, for the good suitors, they do not decide their own fate and their punishment is unfair. As Athena tells Odysseus to go test the suitors, \"she had no thought of saving any out of the massacre which was to come\" (Od. 17.364-365). The clearest case is Amphinomus, who Odysseus calls decent and intelligent. He is warned directly to leave before the slaughter (Od. 18.124-149). Amphinomus gets troubled by the warning, but does not leave, because \"Athena had condemned him to be defeated by Telemachus with his strong spear\" (Od. 18.155-158). He was warned, he listened, and he still dies, just like the crews who did everything right with the Laestrygonians and Scylla. On the other hand, Odysseus was allowed to live long enough to learn from earlier mistakes, and gets rewarded with homecoming, his family, and revenge. His crew and the decent suitors never got that chance."
     ]
