@@ -52,7 +52,7 @@
     "title": "Scylla and Charybdis",
     "citation": "Book 12, lines 201-259",
     "image": "/scylla.png",
-    "imageCredit": "Gino D'Antonio, 1968",
+    "imageCredit": "Title Unknown, Gino D'Antonio, 1968",
     "setup": "Your ship is approaching the narrow strait between the sea monster Scylla and the whirlpool Charybdis. The goddess Circe has warned you that Scylla will snatch six of your men as you pass, and that she cannot be fought. Your crew do not know. If you tell them, they might panic, stop rowing, and hide below deck.",
     "choices": [
       { "id": "warn", "text": "Warn the crew about Scylla" },
@@ -66,7 +66,7 @@
   {
     "id": "cattle-of-helios",
     "title": "The Cattle of Helios",
-    "citation": "Book 12 lines 260-418",
+    "citation": "Book 12, lines 260-418",
     "image": "/cattle_of_helios.jpg",
     "imageCredit": "\"Odysseus and the cattle of Helios\", Sanctuary of Echoes, 2026",
     "setup": "Your ship is stranded on Thrinacia, the island where the sun god Helios keeps his cattle. The winds have you trapped here for a month and the food is dwindling. Circe and Tiresias have both warned you that eating the cattle will curse you and your crew.",
@@ -98,7 +98,7 @@
   {
     "id": "return-to-ithaca",
     "title": "Return to Ithaca",
-    "citation": "Books 17, 355-491 ",
+    "citation": "Book 17, lines 355-491 ",
     "image": "/return_to_ithaca.jpg",
     "imageCredit": "\"The Return of Ulysses\", Edward Armitage, 1840",
     "setup": "You are home at last after 20 years. You have strung your old bow, revealed who you are, and shot the suitor Antinous dead. The rest of the suitors are trapped in your hall. Eurymachus begs you for mercy, blames everything on Antinous, and promises that the suitors will repay everything they have eaten and drunk.",

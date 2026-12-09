@@ -66,6 +66,9 @@ function Writeup() {
           Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton, 2018.
         </li>
         <li>
+          Netchev, Simeon. <em>Odysseus' Ten-Year Journey Home</em>. 2022. <em>World History Encyclopedia</em>.
+        </li>
+        <li>
           "Odysseus's Encounter with the Laestrygones." <em>Encyclopedia Britannica</em>. Accessed 29 Nov. 2026.
         </li>
         <li>
