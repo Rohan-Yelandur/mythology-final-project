@@ -25,13 +25,6 @@
   text-align: center;
 }
 
-.summary h3 {
-  margin: 1.5rem 0 0.25rem;
-  color: #d4a64a;
-  font-family: var(--font-main);
-  font-size: 1.5rem;
-}
-
 .summary-button {
   align-self: center;
   margin-top: 2rem;

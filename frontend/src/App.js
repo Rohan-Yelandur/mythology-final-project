@@ -28,7 +28,7 @@ function App() {
   }
 
   return (
-    <div className="App">
+    <div>
       <Hero />
       <About started={shownCount > 0} onStart={() => setShownCount(1)} />
       {scenarios.slice(0, shownCount).map((scenario, i) => {

@@ -7,8 +7,7 @@ function Scenario({ scenario, chosen, onChoose, showContinue, continueText, onCo
   useEffect(() => {
     fetch(`/api/votes?scenario=${scenario.id}`)
       .then((response) => response.json())
-      .then((data) => setVotes(data))
-      .catch(() => setVotes({}));
+      .then((data) => setVotes(data));
   }, [scenario.id]);
 
   let totalVotes = 0;
@@ -45,12 +44,14 @@ function Scenario({ scenario, chosen, onChoose, showContinue, continueText, onCo
           {totalVotes === 0 ? (
             <p>No votes yet.</p>
           ) : (
-            scenario.choices.map((choice) => (
-              <p key={choice.id}>
-                {Math.round((Number(votes[choice.id] || 0) / totalVotes) * 100)}% chose "{choice.text}" (
-                {Number(votes[choice.id] || 0)} votes)
-              </p>
-            ))
+            scenario.choices.map((choice) => {
+              const count = Number(votes[choice.id] || 0);
+              return (
+                <p key={choice.id}>
+                  {Math.round((count / totalVotes) * 100)}% chose "{choice.text}" ({count} votes)
+                </p>
+              );
+            })
           )}
 
           <h3>Analysis</h3>

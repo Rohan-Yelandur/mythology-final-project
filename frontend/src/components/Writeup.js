@@ -45,38 +45,40 @@ function Writeup() {
         In the future I would try to get more players who do not know the story of the <em>Odyssey</em>. It would be fascinating to see the difference in choices between those who know the story's choices beforehand and those who are playing blind. I would also add more gameplay elements and animations to make the journey feel alive and more interactive.
       </p>
 
-      <h2>Citations</h2>
+      <h2>Works Cited</h2>
       <ul>
         <li>
-          Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton &amp; Company, 2018.
+          Armitage, Edward. <em>The Return of Ulysses</em>. 1840, Leeds Art Gallery.
         </li>
         <li>
-          Armitage, Edward. <em>The Return of Ulysses</em>. 1840, Leeds Art Gallery, Leeds.
-        </li>
-        <li>
-          Böcklin, Arnold. <em>Odysseus and Calypso</em>. 1882, Kunstmuseum Basel, Basel.
+          Böcklin, Arnold. <em>Odysseus and Calypso</em>. 1882, Kunstmuseum Basel. <em>Art History Project</em>.
         </li>
         <li>
           Böcklin, Arnold. <em>Odysseus and Polyphemus</em>. 1896, Museum of Fine Arts, Boston.
         </li>
         <li>
-          D'Antonio, Gino. 1968 <em>Look and Learn</em>.  
+          D'Antonio, Gino. Illustration of Odysseus passing Scylla and Charybdis. 1968. <em>Look and Learn</em>.
         </li>
         <li>
-          <em>Head of Odysseus</em>. Sperlonga group, Museo Archeologico Nazionale, Sperlonga. Photograph by
-          Jastrow, 2006. <em>Wikimedia Commons</em>.
+          <em>Head of Odysseus</em>. Museo Archeologico Nazionale di Sperlonga. Photograph by Jastrow, 2006. <em>Wikimedia Commons</em>.
+        </li>
+        <li>
+          Homer. <em>The Odyssey</em>. Translated by Emily Wilson, W. W. Norton, 2018.
         </li>
         <li>
           "Odysseus's Encounter with the Laestrygones." <em>Encyclopedia Britannica</em>. Accessed 29 Nov. 2026.
         </li>
         <li>
-          Sanctuary of Echoes. <em>[Title]</em>. 2026. <em>Sanctuary of Echoes</em>.
+          Sanctuary of Echoes. <em>Odysseus and the Cattle of Helios</em>. <em>Instagram</em>, 2026.
+        </li>
+        <li>
+          Silk, Michael. "The <em>Odyssey</em> and Its Explorations." <em>The Cambridge Companion to Homer</em>, edited by Robert Fowler, Cambridge UP, 2004, pp. 31–44.
+        </li>
+        <li>
+          Thulden, Theodoor van. <em>Odysseus Fighting the Cicones</em>. 1632. <em>Wikimedia Commons</em>.
         </li>
         <li>
           Turner, J. M. W. <em>Ulysses Deriding Polyphemus</em>. 1829, National Gallery, London.
-        </li>
-        <li>
-          Van Thulden, Theodoor. <em>Odysseus Fighting the Cicones</em>. 1632, [Museum, City].
         </li>
       </ul>
     </main>
